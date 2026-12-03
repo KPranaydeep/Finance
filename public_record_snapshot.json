@@ -1,7 +1,7 @@
 {
   "basket_id": "PUBLIC-01",
-  "generated_at": "2026-12-03T15:17:08.550195+00:00",
-  "payload_sha256": "341d7d2dd3935b2c9e7d1317a4094d4b50af1e9b92b87e3f445a31a799fe2205",
+  "generated_at": "2026-12-03T16:22:44.918383+00:00",
+  "payload_sha256": "c77165342b5b9ded875256be32e7daccac498d81da6646cb953944083c52e674",
   "record": {
     "active_forecast_realizations": [
       {
@@ -438114,6 +438114,102 @@
       },
       "previous_hash": "440b4c86b6800519d69245f7a133d62d0e5b3d97ea8c9c1d6dc874f62ef79098",
       "seq": 1279
+    },
+    {
+      "baseline_id": "d75252bb08777cc0579b81ef63bcdb58d500c896b63d18712a44ee26af83c432",
+      "basket_id": "PUBLIC-01",
+      "created_at": "2026-12-03T16:22:05.298723+00:00",
+      "event_hash": "828cb3a52590d44f4c7ecc9fcc84203494e6c4137c4b9678afa1bb42b292cd14",
+      "event_key": "failure:d75252bb08777cc0579b81ef63bcdb58d500c896b63d18712a44ee26af83c432:2026-12-03T16:21:53.767467+00:00:CORPORATE_ACTION_REVIEW_REQUIRED",
+      "kind": "FAILURE",
+      "payload": {
+        "checked_at": "2026-12-03T16:21:53.767467+00:00",
+        "model_only": true,
+        "publication_id": "PUB-64854163FE1A64EEFFEFC6B9",
+        "reason": "CORPORATE_ACTION_REVIEW_REQUIRED",
+        "stage": "assessment",
+        "status": "CANNOT_ASSESS"
+      },
+      "previous_hash": "230691b78b9cc8df27bf912455b753cd38680d46da412b0e19ff03b74a7b5821",
+      "seq": 1280
+    },
+    {
+      "baseline_id": "a8e8704fad54ad10c888376d6e89a6365895b5803ee127d34df149beea625b4f",
+      "basket_id": "PUBLIC-01",
+      "created_at": "2026-12-03T16:22:10.378908+00:00",
+      "event_hash": "ddba805d6caf29a1cb8efe52f2010112180080c2e845e4151ebadaf1dc965a8a",
+      "event_key": "failure:a8e8704fad54ad10c888376d6e89a6365895b5803ee127d34df149beea625b4f:2026-12-03T16:21:53.767467+00:00:CORPORATE_ACTION_REVIEW_REQUIRED",
+      "kind": "FAILURE",
+      "payload": {
+        "checked_at": "2026-12-03T16:21:53.767467+00:00",
+        "model_only": true,
+        "publication_id": "PUB-8C8690BE7A2F12FD7669567B",
+        "reason": "CORPORATE_ACTION_REVIEW_REQUIRED",
+        "stage": "assessment",
+        "status": "CANNOT_ASSESS"
+      },
+      "previous_hash": "828cb3a52590d44f4c7ecc9fcc84203494e6c4137c4b9678afa1bb42b292cd14",
+      "seq": 1281
+    },
+    {
+      "baseline_id": "3e6cd29b14a488e367cb0bfc14890333902b9f450dd959f0d36041e0ed8d46b0",
+      "basket_id": "PUBLIC-01",
+      "created_at": "2026-12-03T16:22:21.296718+00:00",
+      "event_hash": "a45dbb2289eb5f259766ee7d46660ba9718d72868205a99245e49ce1739971be",
+      "event_key": "heartbeat:3e6cd29b14a488e367cb0bfc14890333902b9f450dd959f0d36041e0ed8d46b0:2026-12-03T16:21:53.767467+00:00",
+      "kind": "HEARTBEAT",
+      "payload": {
+        "alerts_enabled": false,
+        "as_of": "2026-12-02",
+        "at": "2026-12-03T16:21:53.767467+00:00"
+      },
+      "previous_hash": "ddba805d6caf29a1cb8efe52f2010112180080c2e845e4151ebadaf1dc965a8a",
+      "seq": 1282
+    },
+    {
+      "baseline_id": "9062b39c26055b1f71968de9e11a632d3ae549842008b88a3ef7c5099d294942",
+      "basket_id": "PUBLIC-01",
+      "created_at": "2026-12-03T16:22:28.649354+00:00",
+      "event_hash": "6b62f20d43ba3c8de2be635e2e103534944efe26d97293a6dc8e9bb63c75b821",
+      "event_key": "heartbeat:9062b39c26055b1f71968de9e11a632d3ae549842008b88a3ef7c5099d294942:2026-12-03T16:21:53.767467+00:00",
+      "kind": "HEARTBEAT",
+      "payload": {
+        "alerts_enabled": false,
+        "as_of": "2026-12-02",
+        "at": "2026-12-03T16:21:53.767467+00:00"
+      },
+      "previous_hash": "a45dbb2289eb5f259766ee7d46660ba9718d72868205a99245e49ce1739971be",
+      "seq": 1283
+    },
+    {
+      "baseline_id": "7145fce88699af25542c9b576a8c17dccfe12008f9abcb4108c9a360d751d9c9",
+      "basket_id": "PUBLIC-01",
+      "created_at": "2026-12-03T16:22:34.760683+00:00",
+      "event_hash": "e52ff4e96756af8af9654eb5670aa10fe688bb5592fbf65a988a4a0697170363",
+      "event_key": "heartbeat:7145fce88699af25542c9b576a8c17dccfe12008f9abcb4108c9a360d751d9c9:2026-12-03T16:21:53.767467+00:00",
+      "kind": "HEARTBEAT",
+      "payload": {
+        "alerts_enabled": false,
+        "as_of": "2026-12-02",
+        "at": "2026-12-03T16:21:53.767467+00:00"
+      },
+      "previous_hash": "6b62f20d43ba3c8de2be635e2e103534944efe26d97293a6dc8e9bb63c75b821",
+      "seq": 1284
+    },
+    {
+      "baseline_id": "9eff98fee8a2d89365b36927d10030cf26eb77e42f72b19ecb88b30dd6e65d60",
+      "basket_id": "PUBLIC-01",
+      "created_at": "2026-12-03T16:22:42.187837+00:00",
+      "event_hash": "7727d0fe11f0291197945781b1bbf4e291693b1eadf3d70231b359dccb95d085",
+      "event_key": "heartbeat:9eff98fee8a2d89365b36927d10030cf26eb77e42f72b19ecb88b30dd6e65d60:2026-12-03T16:21:53.767467+00:00",
+      "kind": "HEARTBEAT",
+      "payload": {
+        "alerts_enabled": false,
+        "as_of": "2026-12-02",
+        "at": "2026-12-03T16:21:53.767467+00:00"
+      },
+      "previous_hash": "e52ff4e96756af8af9654eb5670aa10fe688bb5592fbf65a988a4a0697170363",
+      "seq": 1285
     }
   ],
   "schema": "public-portfolio-record-snapshot",
